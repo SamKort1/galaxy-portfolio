@@ -192,13 +192,24 @@ body {
   color: var(--color-void);
 }
 
+/* The links sit on the bright disk at the top of the page, so they carry
+   their own dark glass instead of relying on what is behind them. */
+.nav-links {
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  padding: 0.6rem 1.5rem;
+  background: rgb(3 3 4 / 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
 .nav-link {
   position: relative;
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--color-ash);
+  color: rgb(236 231 223 / 0.8);
   transition: color 0.3s ease;
 }
 

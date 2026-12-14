@@ -19,7 +19,7 @@ export function Nav() {
         <a href="#top" className="font-mono text-[11px] uppercase tracking-[0.32em] text-bone">
           {profile.name}
         </a>
-        <ul className="hidden items-center gap-9 md:flex">
+        <ul className="nav-links hidden items-center gap-8 md:flex">
           {links.map((link) => (
             <li key={link.href}>
               <a href={link.href} className="nav-link">
